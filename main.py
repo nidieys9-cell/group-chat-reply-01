@@ -17,6 +17,17 @@ next person to type volunteers to host Christmas, cook, and explain
 the whole thread to Grandma — so the rational move is to stop typing,
 which is the only way a group chat ever actually ends.
 
+Revision note on the fixed line's mechanism: it is a silence-reward
+versus reply-penalty escalation chain in two beats. Beat one pays
+everyone who stops typing ("Silence gets pizza"), making quiet the
+winning move. Beat two loads the entire cost onto whoever breaks
+that silence, and the penalty escalates in three steps — hosting
+Christmas (the venue and the bill), cooking (the labour), then
+explaining this to Grandma (the social reckoning). Each step is
+worse than the last, so nobody wants to be the next reply, and the
+argument dies because continuing it has become the most expensive
+option in the chat.
+
 Usage:
     python3 main.py                            # writes /output/entry.txt
     ENTRY_OUTPUT=/tmp/group-entry.txt python3 main.py  # local check
